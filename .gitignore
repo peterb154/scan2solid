@@ -1,0 +1,12 @@
+# Your own parts: args, notes, scans, outputs
+parts/
+*.stl
+*.obj
+*.ply
+*.tsm
+*.npy
+*.png
+out/
+__pycache__/
+.venv/
+.pytest_cache/
