@@ -83,3 +83,7 @@ uv run python quad2tsm.py part.stl part.tsm --quad 1.8 --fit 0
 ```bash
 uv run pytest
 ```
+
+## License
+
+MIT
